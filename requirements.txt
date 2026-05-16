@@ -4,4 +4,4 @@ beautifulsoup4
 pandas
 openpyxl
 pypdf
-chardet
+chardetstreamlit run app.py
